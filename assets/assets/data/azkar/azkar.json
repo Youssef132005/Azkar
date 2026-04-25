@@ -1,0 +1,129 @@
+{
+  "categories": [
+    {
+      "id": "morning",
+      "name": "Morning Azkar",
+      "icon": "sun",
+      "azkar": [
+        {
+          "id": "morning_1",
+          "title": "Seeking protection",
+          "arabic": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
+          "transliteration": "A'udhu bi kalimatillahi at-tammati min sharri ma khalaq.",
+          "translation": "I seek refuge in the perfect words of Allah from the evil of what He has created.",
+          "repeat": 3,
+          "reference": "Muslim"
+        },
+        {
+          "id": "morning_2",
+          "title": "Morning declaration",
+          "arabic": "أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ",
+          "transliteration": "Asbahna wa asbahal-mulku lillah.",
+          "translation": "We have entered a new morning and with it all dominion belongs to Allah.",
+          "repeat": 1,
+          "reference": "Abu Dawud"
+        }
+      ]
+    },
+    {
+      "id": "evening",
+      "name": "Evening Azkar",
+      "icon": "night",
+      "azkar": [
+        {
+          "id": "evening_1",
+          "title": "Evening declaration",
+          "arabic": "أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ",
+          "transliteration": "Amsayna wa amsal-mulku lillah.",
+          "translation": "We have entered a new evening and with it all dominion belongs to Allah.",
+          "repeat": 1,
+          "reference": "Abu Dawud"
+        },
+        {
+          "id": "evening_2",
+          "title": "Evening protection",
+          "arabic": "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ",
+          "transliteration": "Bismillah alladhi la yadurru ma'a ismihi shay'un.",
+          "translation": "In the name of Allah with whose name nothing can cause harm.",
+          "repeat": 3,
+          "reference": "Tirmidhi"
+        }
+      ]
+    },
+    {
+      "id": "sleep",
+      "name": "Before Sleep",
+      "icon": "sleep",
+      "azkar": [
+        {
+          "id": "sleep_1",
+          "title": "Before sleeping prayer",
+          "arabic": "بِاسْمِكَ رَبِّي وَضَعْتُ جَنْبِي وَبِكَ أَرْفَعُهُ",
+          "transliteration": "Bismika rabbi wada'tu janbi wa bika arfa'uhu.",
+          "translation": "In Your name, my Lord, I lie down and in Your name I rise.",
+          "repeat": 1,
+          "reference": "Bukhari"
+        },
+        {
+          "id": "sleep_2",
+          "title": "Tasbih before sleep",
+          "arabic": "سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَاللَّهُ أَكْبَرُ",
+          "transliteration": "SubhanAllah, Alhamdulillah, Allahu Akbar.",
+          "translation": "Glory be to Allah, all praise is for Allah, and Allah is the Greatest.",
+          "repeat": 33,
+          "reference": "Bukhari and Muslim"
+        }
+      ]
+    },
+    {
+      "id": "after_prayer",
+      "name": "After Prayer",
+      "icon": "prayer",
+      "azkar": [
+        {
+          "id": "prayer_1",
+          "title": "Istighfar",
+          "arabic": "أَسْتَغْفِرُ اللَّهَ",
+          "transliteration": "Astaghfirullah.",
+          "translation": "I seek forgiveness from Allah.",
+          "repeat": 3,
+          "reference": "Muslim"
+        },
+        {
+          "id": "prayer_2",
+          "title": "Ayat al-Kursi",
+          "arabic": "اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ",
+          "transliteration": "Allahu la ilaha illa huwa al-hayyul-qayyum.",
+          "translation": "Allah, none has the right to be worshipped but Him, the Ever-Living, the Sustainer.",
+          "repeat": 1,
+          "reference": "An-Nasa'i"
+        }
+      ]
+    },
+    {
+      "id": "ruqyah",
+      "name": "Ruqyah",
+      "icon": "prayer",
+      "azkar": [
+        {
+          "id": "ruqyah_1",
+          "title": "Seeking complete protection",
+          "arabic": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
+          "transliteration": "A'udhu bi kalimatillahi at-tammati min sharri ma khalaq.",
+          "translation": "I seek refuge in the perfect words of Allah from the evil of what He created.",
+          "repeat": 3,
+          "reference": "Muslim"
+        },
+        {
+          "id": "ruqyah_2",
+          "title": "Supplication for healing",
+          "arabic": "اللَّهُمَّ رَبَّ النَّاسِ أَذْهِبِ الْبَأْسَ اشْفِ وَأَنْتَ الشَّافِي",
+          "transliteration": "Allahumma rabban-nasi adhhib al-ba'sa ishfi wa anta ash-shafi.",
+          "translation": "O Allah, Lord of mankind, remove the harm and grant cure, for You are the Healer.",
+          "repeat": 1,
+          "reference": "Bukhari and Muslim"
+        }
+      ]
+    }
+  ]
+}
